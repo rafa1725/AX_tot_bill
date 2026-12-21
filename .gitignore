@@ -1,0 +1,10 @@
+.env
+__pycache__/
+ledger.json
+ledger_backup.json
+.venv/
+영수증*.jpg
+영수증*.jpeg
+영수증*.png
+.DS_Store
+.env.example
